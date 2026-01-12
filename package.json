@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/anysphere/streaming-markdown-parser#readme",
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "typescript": "^5.0.4"
   }
 }
